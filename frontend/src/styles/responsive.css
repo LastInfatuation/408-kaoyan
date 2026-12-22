@@ -1,0 +1,36 @@
+/* ============================================
+   响应式断点工具类
+   ============================================ */
+
+/* PC端侧边栏显示 */
+@media (max-width: 768px) {
+  .hide-on-mobile {
+    display: none !important;
+  }
+}
+
+@media (min-width: 769px) {
+  .hide-on-desktop {
+    display: none !important;
+  }
+}
+
+/* 容器宽度 */
+.container {
+  width: 100%;
+  max-width: var(--content-max-width);
+  margin: 0 auto;
+  padding: 0 var(--spacing-md);
+}
+
+/* 移动端适配 Element Plus */
+@media (max-width: 768px) {
+  .el-dialog {
+    width: 90% !important;
+    margin: 0 auto;
+  }
+  
+  .el-table {
+    font-size: var(--font-size-sm);
+  }
+}

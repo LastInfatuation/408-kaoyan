@@ -1,0 +1,87 @@
+/* ============================================
+   CSS 变量定义
+   ============================================ */
+:root {
+  /* 断点 */
+  --breakpoint-sm: 640px;
+  --breakpoint-md: 768px;
+  --breakpoint-lg: 1024px;
+  --breakpoint-xl: 1280px;
+
+  /* 品牌色 */
+  --color-primary: #409eff;
+  --color-primary-light: #66b1ff;
+  --color-primary-dark: #3a8ee6;
+  --color-primary-bg: #ecf5ff;
+
+  /* 功能色 */
+  --color-success: #67c23a;
+  --color-warning: #e6a23c;
+  --color-danger: #f56c6c;
+  --color-info: #909399;
+
+  /* 文字色 */
+  --color-text-primary: #303133;
+  --color-text-regular: #606266;
+  --color-text-secondary: #909399;
+  --color-text-placeholder: #c0c4cc;
+
+  /* 边框色 */
+  --color-border: #dcdfe6;
+  --color-border-light: #e4e7ed;
+  --color-border-lighter: #ebeef5;
+
+  /* 背景色 */
+  --color-bg: #f5f7fa;
+  --color-bg-white: #ffffff;
+  --color-bg-page: #f0f2f5;
+
+  /* 科目色 */
+  --color-ds: #409eff;    /* 数据结构 - 蓝 */
+  --color-co: #67c23a;    /* 计组 - 绿 */
+  --color-os: #e6a23c;    /* 操作系统 - 橙 */
+  --color-cn: #f56c6c;    /* 计网 - 红 */
+
+  /* 难度色 */
+  --color-easy: #67c23a;
+  --color-medium: #e6a23c;
+  --color-hard: #f56c6c;
+  --color-extreme: #8b0000;
+
+  /* 间距 */
+  --spacing-xs: 4px;
+  --spacing-sm: 8px;
+  --spacing-md: 16px;
+  --spacing-lg: 24px;
+  --spacing-xl: 32px;
+
+  /* 圆角 */
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+  --radius-round: 50%;
+
+  /* 阴影 */
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.05);
+  --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.08);
+  --shadow-lg: 0 8px 24px rgba(0, 0, 0, 0.12);
+
+  /* 字号 */
+  --font-size-xs: 12px;
+  --font-size-sm: 13px;
+  --font-size-md: 14px;
+  --font-size-lg: 16px;
+  --font-size-xl: 18px;
+  --font-size-xxl: 20px;
+  --font-size-title: 24px;
+
+  /* 布局 */
+  --header-height: 60px;
+  --sidebar-width: 220px;
+  --tabbar-height: 56px;
+  --content-max-width: 1200px;
+
+  /* 过渡 */
+  --transition-fast: 0.15s ease;
+  --transition-normal: 0.3s ease;
+}
